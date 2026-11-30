@@ -1,10 +1,10 @@
 [Adblock Plus 2.0]
-! Checksum: 1fd51bzS8waAdgYq6EDO9A
+! Checksum: lhw2HFHA1vGYUpxNMpZhJw
 ! id: 294D21F0-B3DC-11EF-9B01-F73C7F3A4DB5
-! DiffUrl: https://easylist-downloads.adblockplus.org/v3/diff/distraction-control-free/5835bb429e6eff193f3aae322d7cd23c4e32b9e1.json
-! Version: 202611230703
+! DiffUrl: https://easylist-downloads.adblockplus.org/v3/diff/distraction-control-free/9f185f3a25ffd0d75897e67377680ff243a94efd.json
+! Version: 202611300703
 ! Title: Free - Distraction Control
-! Last modified: 23 Nov 2026 07:03 UTC
+! Last modified: 30 Nov 2026 07:03 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://help.getadblock.com/support/home
 !
@@ -88,6 +88,8 @@ nijisanji.jp##[class*="suggestLoginModal"]
 cafe.naver.com##.FloatingJoinButton
 ! Example: https://www.unileverfoodsolutions.de/
 unileverfoodsolutions.de##.signup-promotion
+! https://www.bergfreunde.nl/
+bergfreunde.*###registration-popup
 ! *** distraction-control:signup/snippet.txt ***
 !
 ! site specific snippet rules
@@ -202,6 +204,8 @@ school-xyz.com##.uc-promobar
 ! Example: https://www.brother.ca/en/
 brother.ca##.hasCatFishOverlay.active
 brother.ca##.catfishblock
+! Example: https://www.arizonainn.com/
+arizonainn.com##.slidein-popup
 ! *** distraction-control:suggestion/snippet.txt ***
 !
 ! site specific snippet rules
@@ -224,6 +228,7 @@ fastreel.com#$#simulate-mouse-event '.om-position-popup .CampaignType--popup but
 gbnews.com#$#simulate-mouse-event '.tp-modal-open .tp-close'
 wowcher.*#$#simulate-mouse-event '.modal-open button[aria-label="Close Modal"]'
 wowcher.*#$#simulate-mouse-event '.exit-promo-modal[style^="display: block;"] button[aria-label="Close modal"]'
+arizonainn.com#$#simulate-mouse-event '.modal-popup.uk-open .uk-modal-close-outside'
 ! *** distraction-control:video/blocking_general.txt ***
 !
 ! general blocking rules
