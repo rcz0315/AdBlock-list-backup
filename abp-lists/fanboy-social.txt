@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612141514
+! Version: 202612151949
 ! Title: Fanboy's Social Blocking List
-! Last modified: 14 Dec 2026 15:14 UTC
+! Last modified: 15 Dec 2026 19:49 UTC
 ! Expires: 4 days (update frequency)
-! Commit: ee8342acf612f75ba394315697db778ec7724de0
+! Commit: 5b72c2ea0a2252d4111832a28b883d7954111e74
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -289,7 +289,6 @@
 /shareit.js
 /shareon.iife.js
 /shareon.min.css
-/sharer.js
 /sharethis-buttons.js
 /sharethis.js
 /shareThisIcons.png
@@ -14137,7 +14136,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||iconspedia.com/icon/$image,~third-party
 @@||inscience.news/svc/getscript.aspx$script,~third-party
 @@||instagram.com/p/$subdocument,third-party
-@@||jsdelivr.net/npm/sharer.js
 @@||kinogoo.cc/engine/classes/min/index.php$~third-party,xmlhttprequest
 @@||livesicilia.it/wp-content/plugins/digistream/digiplayer/js/videojs-share.min.js?$script,~third-party
 @@||login.kataweb.it^*/sprite-social.png
