@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: Aiio7+ChWmH/jcWSuJ2j+A
-! Version: 202612180435
+! Checksum: S1DB66Sf0MwoAPsSUgpqJg
+! Version: 202612190400
 ! Title: Fanboy's Annoyance List
-! Last modified: 2026-12-18 04:35 UTC
+! Last modified: 2026-12-19 04:00 UTC
 ! Expires: 9 days (update frequency)
 ! Homepage: https://easylist.to/
 ! License: http://creativecommons.org/licenses/by/3.0/
@@ -35913,6 +35913,7 @@ glashuette-original.com###js_dataNnoticeBackdrop
 glashuette-original.com###js_dataNnoticeBtns
 juno.co.uk###juno-cookie-consent
 2game.com###jvCookiePopup
+knoxcall.com###kc-consent-banner
 chipotle.com###ketch-consent-banner
 forbes.com###ketch-consent-overlay
 carmax.com###kmx-privacy-popup
@@ -37297,6 +37298,7 @@ audi.com##.ensPrivacyManager
 crunchyroll.com##.erc-anonymous-consent
 communitymarkethub.com##.et-cookies-popup-wrapper
 ml-quant.com##.ettof6h4
+blog.vvauban.com##.eu-cookie-notification-dialog
 airproducts.co.uk##.eu-dp
 componentsearchengine.com##.eu-message
 hotelesmares.com,niedersteinhof.it,skinmc.net##.eu-popup
@@ -46211,6 +46213,7 @@ avtocod.ru##cookie-accept-terms
 vmeste.mosreg.ru##dd-cookie-accept-banner
 sostav.ru##div:has(> p>a[href$="/page/policy"])
 rabota.sber.ru##div[class*="styled__CookieWrapper-"]
+mos.ru##div[class^="AcceptCookies_acceptCookies_"]
 meta-ratings.kz,metarating.com.ua,metaratings.by,metaratings.ru,metaratings.tj##div[class^="CookieAllowance-module-"]
 ggsel.net##div[class^="CookieBanner-module"]
 sberbank.com,sberbank.ru##div[class^="CookieWarning-"]
@@ -50527,7 +50530,7 @@ anthropocenemagazine.org,diycarserviceparts.co.uk,factkeepers.com,nutritioncare.
 realestatemagazine.ca##.et_newsletter_area
 sammyguru.com##.et_pb_row_0_tb_footer
 cocktailsaway.com##.et_pb_widget
-androidcentral.com,cyclingnews.com,nexttv.com,realhomes.com,t3.com,techradar.com,whathifi.com,whattowatch.com##.exit-intent
+advnture.com,androidcentral.com,coachweb.com,cyclingnews.com,nexttv.com,realhomes.com,t3.com,techradar.com,whathifi.com,whattowatch.com##.exit-intent
 captainaltcoin.com##.exit-intent-acm
 bookmundi.com##.exit-modal
 publicdomainreview.org##.exit-modal__shade
@@ -50835,6 +50838,7 @@ newstatesman.com##.july22-newsletter
 usmagazine.com##.just-from-us-widget
 qz.com##.kHmXgL
 christinacooks.com##.kadence-conversion-wrap
+knoxcall.com##.kc-sub-pop
 joanwestenberg.com,ppc.land##.kg-cta-card
 the-londoner.co.uk##.kg-cta-content
 alsterrunde.com,beautifulpublicdata.com,codereliant.io,evinfocus.com,gardinerbryant.com,gkogan.co,leicester.news,livpost.co.uk,micahflee.com,newslttrs.com,overkill.wtf,oxfordclarion.uk,ppc.land,scarletink.com,simone.org,this.weekinsecurity.com##.kg-signup-card
@@ -51363,6 +51367,7 @@ slate.com##.prudie-google-form
 cricket365.com,football365.com,golf365.com,loverugbyleague.com,planetf1.com,planetfootball.com,planetrugby.com,teamtalk.com,tennis365.com##.ps-email-subscription
 pridesource.com##.psnl
 techrepublic.com##.pt-\[20px\]
+totei.com##.pt-\[var\(--newsletter-feather\)\]
 campblessing.org,canaleenergia.com,celebrityaccess.com,eastasiaforum.org,esplanade.hr,flowmountainbike.com,mag.toyota.co.uk##.pum-overlay
 ess-news.com,pv-magazine.com##.pvmagazine-newsletter-block
 sprintmedical.in##.py-8.bg-gradient

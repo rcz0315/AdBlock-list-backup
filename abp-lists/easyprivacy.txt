@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612180602
+! Version: 202612190543
 ! Title: EasyPrivacy
-! Last modified: 18 Dec 2026 06:02 UTC
+! Last modified: 19 Dec 2026 05:43 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 0ad17cdd90c92d55f4856747b9bc76e118816a0b
+! Commit: 1edbc7c31f24c576b3cdaf9c87123da9e77b530f
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -3385,6 +3385,7 @@ _WebVitalsReporter_
 .umusic-online.com^*/o.gif
 .useinsider.com/pixel?$image
 .vzbv.de/-open2/$image
+.vzbv.de/-open3/$image
 .warehousefashion.com/warehouse/e/$image
 .webex.com/q/
 .wix.com/_api/ping/
@@ -5420,6 +5421,7 @@ omni.soundestlink.com$image
 ||lucidel.com^$third-party
 ||luckyorange.com^$third-party
 ||luckyorange.net^$third-party
+||luigisbox.tech^$third-party
 ||lumatag.co.uk^$third-party
 ||luminate.com^$third-party
 ||lxtrack.com^$third-party
@@ -6847,6 +6849,7 @@ omni.soundestlink.com$image
 ||3rdspacetech.com^
 ||4jnzhl0d0.com^
 ||82o9v830.com^
+||abbeybricks.com^
 ||abilityscale.com^
 ||abilitytoucan.com^
 ||abilityworkout.com^
@@ -7021,6 +7024,7 @@ omni.soundestlink.com$image
 ||battleburst.com^
 ||battlekite.com^
 ||bawdybalance.com^
+||beamboons.com^
 ||beamvolcano.com^
 ||beancontrol.com^
 ||beandelight.com^
@@ -7089,6 +7093,7 @@ omni.soundestlink.com$image
 ||bleedlight.com^
 ||blesspizzas.com^
 ||blisscalendar.com^
+||blissfulbackyard.com^
 ||blissfulcrescendo.com^
 ||blissfullagoon.com^
 ||blitzcampaigns.com^
@@ -7302,6 +7307,7 @@ omni.soundestlink.com$image
 ||cloudhustles.com^
 ||cloudjumbo.com^
 ||cloudninefresh.com^
+||clovehall.com^
 ||cloverkeys.com^
 ||clumsycar.com^
 ||clutchcourses.com^
@@ -7829,6 +7835,7 @@ omni.soundestlink.com$image
 ||freezingbuilding.com^
 ||frequentflesh.com^
 ||freshlyhuman.com^
+||freshoutlook.net^
 ||friedone.com^
 ||friendlycrayon.com^
 ||friendlyfold.com^
@@ -11547,6 +11554,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdn.stamped.io/cdn/images/pixel.png
 ||cdn.statically.io/gh/opcdn/analytics/main/script.js
 ||cdn.super.com/remote-event-registry.json
+||cdn.thenewsbox.net/m/impression
 ||cdn.tolt.io/tolt.js
 ||cdn.usefathom.com^
 ||cdn.visits.dqapis.com^
@@ -12476,6 +12484,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||k.streamrail.com^
 ||k5a.io/?i=
 ||kalstats.kaltura.com^
+||kameleoon.io/active-script/event?
 ||kameleoon.io/visit/
 ||kbb.com/partner/$third-party
 ||kelkoogroup.net/st?
@@ -16343,6 +16352,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cxgpt1.goindigo.in/forward/v2/track
 ||cybernews.com/clientfpid/
 ||d.analyticsmania.com^
+||d.fredrin.com^
 ||d.skk.moe^
 ||d401.dollartree.com^
 ||d712.theinformation.com^
@@ -16837,6 +16847,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||insideevs.com/analytics.js
 ||insights-mxp-cdn.coursecareers.com^
 ||insights.builderprofile.aws.dev^
+||insights.pickr.com.au^
 ||instagram.com/ajax/bz
 ||instagram.com/ajax/qm/?
 ||instructables.com/counter
@@ -17832,6 +17843,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||target.nejm.org^
 ||targeting.washpost.nile.works^
 ||tc.geniusmonkey.com^
+||tc.prusa3d.com^
 ||tccd.douglas.
 ||td.airdroid.com^
 ||tealium-proxy.libertex.org^
