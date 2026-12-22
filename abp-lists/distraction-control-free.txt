@@ -1,10 +1,10 @@
 [Adblock Plus 2.0]
-! Checksum: vanZbw8MRLHBISjX3sAGKg
+! Checksum: Ue7FNMAiwqCCBomG/yzh8w
 ! id: 294D21F0-B3DC-11EF-9B01-F73C7F3A4DB5
-! DiffUrl: https://easylist-downloads.adblockplus.org/v3/diff/distraction-control-free/0540072baaab6e5e9fafae4b439c8c5fd60eb925.json
-! Version: 202612140702
+! DiffUrl: https://easylist-downloads.adblockplus.org/v3/diff/distraction-control-free/449fc263c7cc7f0e39f001190c903b72897f0a4f.json
+! Version: 202612210702
 ! Title: Free - Distraction Control
-! Last modified: 14 Dec 2026 07:02 UTC
+! Last modified: 21 Dec 2026 07:02 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://help.getadblock.com/support/home
 !
@@ -124,7 +124,7 @@ bonappetit.com#?#[class^="InContentBarrierFloatingBar"]:-abp-contains(START FREE
 ||cta.outpost.pub/plugin-api^$third-party
 /plugins/wordpress-popup/assets/hustle-ui
 /plugins/hustle/assets/hustle-ui
-/featherlight.min.js
+/featherlight.min.js$domain=~cubesmart.com
 /wp-content/plugins/popup-maker/*$script
 ||modal.vendavalida.com.br/helpers/modal.js
 /jquery.bugme.$script
