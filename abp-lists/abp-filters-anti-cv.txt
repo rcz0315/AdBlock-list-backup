@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: 5Y8FEm4efcOFpsAa4p6C9w
-! Version: 202612240652
+! Checksum: vuXCnIvPMfKamj8VrKkbig
+! Version: 202612250721
 ! Title: ABP filters
-! Last modified: 24 Dec 2026 06:52 UTC
+! Last modified: 25 Dec 2026 07:21 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -674,6 +674,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||blissfullyzebra.com^
 ||blossomrainbow.pro^
 ||blossomstorm.com^
+||bluebellpath.com^
 ||bluebellwillow.com^
 ||boblovable.com^
 ||boldbird.info^
@@ -772,6 +773,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||casualcitrus.biz^
 ||casualviolet.com^
 ||casualyarn.com^
+||caveheath.pro^
 ||cavemoss.me^
 ||certainacorn.com^
 ||certainbagel.com^
@@ -849,7 +851,9 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||coolgarden.mobi^
 ||coolgarden.pro^
 ||coolsphere.biz^
+||coralbrook.pro^
 ||coralrainbow.biz^
+||corkdesert.com^
 ||corkpeak.com^
 ||corksadly.com^
 ||correctlynow.com^
@@ -859,6 +863,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||coyoteshell.com^
 ||cramminion.com^
 ||crazychime.com^
+||creativebrass.org^
 ||creekwillow.com^
 ||cricketleaf.com^
 ||cricketlilac.com^
@@ -892,6 +897,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||daffdlmbsatjn.cloudfront.net^
 ||daffodilacorn.com^
 ||daffodilalder.com^
+||daffodilforest.me^
 ||daffodilfrost.mobi^
 ||daffodilrock.mobi^
 ||dailysubsidy.com^
@@ -1020,6 +1026,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||fernheath.me^
 ||fernthunder.com^
 ||fernzenith.com^
+||ferretocean.com^
 ||festiveglove.pro^
 ||festivehorse.com^
 ||fidgetduh.com^
@@ -1110,6 +1117,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||gracefulmeadow.biz^
 ||gracefulmouse.com^
 ||gracefulpony.info^
+||gracefulsail.me^
 ||gracefulvalley.com^
 ||grandband.biz^
 ||grandband.pro^
@@ -1125,6 +1133,8 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||greatchime.mobi^
 ||greatkitten.biz^
 ||greatlyamid.com^
+||greatroad.me^
+||greatroad.pro^
 ||greedilyperky.com^
 ||grubbytrain.com^
 ||gutickyum.com^
@@ -1415,6 +1425,8 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||parrotforest.info^
 ||parrotforest.me^
 ||partridgepuny.com^
+||peacefulcandy.me^
+||peacefulcandy.org^
 ||peacefulcello.com^
 ||peacefulmanta.com^
 ||peacefulmesh.com^
@@ -1492,6 +1504,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||quaigloo.com^
 ||quailtree.com^
 ||quartzlotus.com^
+||quickangle.me^
 ||quickclover.com^
 ||quicktiger.info^
 ||quickwillow.com^
@@ -1504,6 +1517,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||rabbitcloud.info^
 ||rabbitplant.com^
 ||rabbitquartz.com^
+||raccoonrain.com^
 ||radiantack.com^
 ||rainsphere.pro^
 ||rainstormbloom.com^
@@ -1521,6 +1535,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||reindeermaple.biz^
 ||reindeermaple.mobi^
 ||reindeersea.com^
+||reliablecandle.com^
 ||reliablecrown.com^
 ||reliablelinen.com^
 ||reliableorange.com^
@@ -1544,6 +1559,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||robustloaf.com^
 ||robustwillow.org^
 ||rogerouch.com^
+||rosespark.info^
 ||roundoddeven.com^
 ||roundvast.com^
 ||rubyblossom.org^
@@ -1568,7 +1584,9 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||seedkeeping.com^
 ||seminarhost.com^
 ||sharkdrizzle.com^
+||sheepheath.me^
 ||sheepplant.com^
+||sheeptulip.com^
 ||shellleaf.com^
 ||shield.knowt.com^
 ||shieldload.neoseeker.com^
@@ -1736,6 +1754,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||trailwind.pro^
 ||translationwell.com^
 ||treasurealerts.com^
+||treedrizzle.me^
 ||tribegadzooks.com^
 ||trivialblowgun.com^
 ||tulipaspen.com^
@@ -1793,6 +1812,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||violetdrizzle.mobi^
 ||violettrail.info^
 ||violettrail.pro^
+||violetwood.me^
 ||vividbucket.com^
 ||vividcheese.com^
 ||vividcoast.biz^
