@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612250717
+! Version: 202612260656
 ! Title: EasyPrivacy
-! Last modified: 25 Dec 2026 07:17 UTC
+! Last modified: 26 Dec 2026 06:56 UTC
 ! Expires: 4 days (update frequency)
-! Commit: e0b1f4d9a18f28f70a62cd23e88dc61972d7727a
+! Commit: d82a8eae7fdc43c6d8a59fe3044bc97e5d0ec121
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -1344,6 +1344,7 @@
 /index.track?
 /indextools.js
 /ingest/array/*/config.js
+/ingest/e/*$~third-party,xmlhttprequest
 /ingest/i/v0/*
 /init?*&fallbackUserId=
 /inline-pixel.js
@@ -2279,7 +2280,7 @@
 /sluurpy_track.js
 /smart-pixel.min.js
 /smartpixel-1.js
-/smartpixel.$domain=~smartpixel.com|~smartpixel.tv
+/smartpixel.$domain=~smartpixel.com|~smartpixel.com.do|~smartpixel.tv
 /smartTag.bundle.js
 /smarttag/smarttag-
 /smetrics.*/b/ss/*
@@ -2874,6 +2875,7 @@
 /web-pixel-shopify-app-pixel@
 /web-pixel-shopify-custom-pixel@
 /web-pixels@*/web-pixel-*/sandbox/modern/*
+/web-reports?context=
 /web-vitals-analytics.js
 /web-vitals-ga4.js
 /web-vitals-with-attribution.js
@@ -3026,6 +3028,7 @@
 ://cmpworker.
 ://collect.*/pageview
 ://collector.*/event
+://cp.*/now.js
 ://data.*/v1/interact?
 ://data.*=L2cvY29sbGVjd
 ://datacollector.*/event
@@ -5213,6 +5216,7 @@ omni.soundestlink.com$image
 ||inphonic.com^$third-party
 ||inpwrd.com^$third-party
 ||inside-graph.com^$third-party
+||insightech.com^$third-party
 ||insightera.com^$third-party
 ||insightgrit.com^$third-party
 ||insitemetrics.com^$third-party
@@ -7958,6 +7962,7 @@ omni.soundestlink.com$image
 ||goblinindex.com^
 ||godseedband.com^
 ||goldfishgrowth.com^
+||goldrevue.com^
 ||goldstudies.com^
 ||golfcartlaws.com^
 ||golfersrow.com^
@@ -8040,6 +8045,7 @@ omni.soundestlink.com$image
 ||healthyclad.com^
 ||heartbreakingmind.com^
 ||hearthow.com^
+||heateon.com^
 ||heathstyle.com^
 ||heatrave.com^
 ||heavydetail.com^
@@ -8051,6 +8057,7 @@ omni.soundestlink.com$image
 ||helpingbits.com^
 ||hensonempire.com^
 ||heycomputers.com^
+||heycrate.com^
 ||heyhotshots.com^
 ||hfc195b.com^
 ||higherhub.com^
@@ -8065,6 +8072,7 @@ omni.soundestlink.com$image
 ||historyfiesta.com^
 ||historytrade.com^
 ||hitboxdesigns.com^
+||hiteast.net^
 ||hocgeese.com^
 ||hockeyfool.com^
 ||hollowafterthought.com^
@@ -8086,6 +8094,7 @@ omni.soundestlink.com$image
 ||hospitablehall.com^
 ||hospitablehat.com^
 ||hostchutney.com^
+||hostwaves.com^
 ||hotelcloset.com^
 ||houseahoy.com^
 ||housewheels.com^
@@ -8758,6 +8767,7 @@ omni.soundestlink.com$image
 ||princessbeak.com^
 ||pristinecanyon.com^
 ||pristinegale.com^
+||privyrecords.com^
 ||probablepartner.com^
 ||processplantation.com^
 ||procollecting.com^
@@ -8877,6 +8887,7 @@ omni.soundestlink.com$image
 ||recycleweights.com^
 ||redbasketball.com^
 ||redbricksoap.com^
+||redefinethe.net^
 ||redexecs.com^
 ||redmaceta.com^
 ||redmillgroup.com^
@@ -9034,6 +9045,7 @@ omni.soundestlink.com$image
 ||screechingfurniture.com^
 ||screechingstocking.com^
 ||screechingstove.com^
+||screenandhire.com^
 ||screenphotos.com^
 ||scribblestring.com^
 ||scrollservice.com^
@@ -9305,6 +9317,7 @@ omni.soundestlink.com$image
 ||starsmarter.com^
 ||startercost.com^
 ||starwinmedia.com^
+||statcatch.com^
 ||statshunt.com^
 ||statuesqueship.com^
 ||statusinside.com^
@@ -9547,6 +9560,7 @@ omni.soundestlink.com$image
 ||tradedeli.com^
 ||traderbyte.com^
 ||tradetooth.com^
+||trailsec.com^
 ||trainingreality.com^
 ||trainyourlab.com^
 ||tranquilcan.com^
@@ -9690,6 +9704,7 @@ omni.soundestlink.com$image
 ||wackysketch.com^
 ||wafflemakers.net^
 ||waitingnumber.com^
+||walkingsmiles.com^
 ||walkourworld.com^
 ||wanmatures.com^
 ||wantingwindow.com^
@@ -10628,6 +10643,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||tgknt.com^$third-party
 ||thesmilingpencils.com^$third-party
 ||track.robee.tech^$third-party
+||tracker-ec-force.com^$third-party
 ||trackfeed.com^$third-party
 ||uncn.jp^$third-party
 ||valis-cpx.jp^$third-party
@@ -11014,6 +11030,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||afterpay.com^*/v1/event
 ||ai-sentiment.foundryco.app^
 ||aim-tag.hcn.health^
+||airwallex.com/airtracker/
 ||akamaihd.net/p1lakjen.gif
 ||akamaized.net/cookie_check/
 ||aktion.esprit-club.com^$image
@@ -11281,6 +11298,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||api.country.is^$third-party
 ||api.croct.io^
 ||api.dappier.com/app/widget/logwidgetevent
+||api.data.pt.mcclatchy.com^
 ||api.firecrown.com/v1/events
 ||api.gist.ai/v1/analytics/track
 ||api.gleap.io/sessions/ping
@@ -11298,9 +11316,11 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||api.picox.bendingspoons.com/v1/events
 ||api.reo.dev^$third-party
 ||api.sardine.ai/assets/loader.min.js$third-party
+||api.sdk.letscooee.com/v1/event/track-page-unload
 ||api.sided.co/embed/registerDebateEvent
 ||api.sided.co/embed/updateSession
 ||api.sovendus.com/js/landing.js
+||api.tagembed.com/embed/log-uri
 ||api.tally.so/forms/*/events
 ||api.trackship.shipengine.com^
 ||api.transtore.app/api/v2/storefront/tracking
@@ -11364,6 +11384,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||appspot.com/take?
 ||appspot.com/track-analytics-event
 ||appvtexio.weni.ai/pixel.js
+||aptimesi.cmsfly.com^
 ||aramuz.net/frontapi/*/analyticsEvent?
 ||arc.pub/clavis/training/events
 ||arclk.net/trax?
@@ -12023,6 +12044,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||egmontpublishing.dk/tracking/
 ||elpais.com/t.gif
 ||emarketeer.com/tracker/
+||embedo.cc/api/beacon
 ||emrld.cc^$script
 ||emrld.ltd/collect
 ||emrldco.com/collect
@@ -12682,6 +12704,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||logs.spilgames.com^
 ||longtailvideo.com^*/yourlytics-
 ||loomia.com^*/setcookie.html
+||ls.dycdn.net^
 ||lsimg.net^*/vs.js
 ||ltwebstatic.com/she_dist/libs/devices/fpv2.
 ||ltwebstatic.com^*/libs/sensors/
@@ -13033,6 +13056,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||ph.cto.new^
 ||photobox.com/event
 ||photobox.com/logs
+||photos.pixlee.co^
 ||phrasetech.com/api/collect
 ||pi.ispot.tv^
 ||pi.pardot.com/analytics?
@@ -13481,6 +13505,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||ssl-images-amazon.com/images/I/31YXrY93hfL.js$domain=imdb.com
 ||ssl.ceneo.pl/ct/
 ||ssr.streamrail.net^
+||sst.merchology.com^
 ||st.cdnco.us^
 ||st.linkfire.com^
 ||st.putler.com^
@@ -14281,6 +14306,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ! cloudfront
 ||d10lpsik1i8c69.cloudfront.net^
 ||d11bdev7tcn7wh.cloudfront.net^
+||d142xaskhyz56v.cloudfront.net^
 ||d169bbxks24g2u.cloudfront.net^
 ||d16fk4ms6rqz1v.cloudfront.net^
 ||d16hi2v1mh7lg7.cloudfront.net^
@@ -15880,6 +15906,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||a.sputniknews.com/js/sputnik.js
 ||a.streamed.pk/js/script.js
 ||a.tellonym.me^
+||a.www.walmart.com/analytics
 ||a10.nationalreview.com^
 ||aa.avvo.com^
 ||aa.com/aileron/api/log
@@ -16060,6 +16087,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||api-router.kaspersky-labs.com/logger2/metrics/
 ||api-visitor-analytics.intercom.com^
 ||api.audio.com/analytics/event
+||api.browser.lol/*/client/logs
 ||api.channel.io/*/events
 ||api.deepai.org/log_stat
 ||api.doodle.com/data-layer/track
@@ -16624,6 +16652,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||extendoffice.com/analytics.js
 ||extremetech.com/js/ga.js
 ||ezoicanalytics.com/analytics.js
+||ezremove.ai/common/js/ga.js
 ||f.pie.org^
 ||f362.nola.com^
 ||facebook.com/a/bz?
@@ -17389,6 +17418,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||pks-analytics.raenonx.cc^
 ||pl.elements.video^
 ||pl.letsblock.it^
+||pla.uqload.vc^
 ||plausible.bots.gg^
 ||plausible.corsme.com^
 ||plausible.dragonfru.it^
@@ -17445,6 +17475,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||prop.astonvillanews.co.uk^
 ||proporn.com/ajax/log/
 ||proxima.midjourney.com^
+||ps.log.rw^
 ||psychcentral.com/api/drivers/
 ||pt.blubrry.com^
 ||public.tableau.com/inst?v=
@@ -18621,6 +18652,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||kickstarter.com/Uy3R669N/init.js
 ||kiehls.com/IZ/PXG8ATFja1/init.js
 ||kiva.org/r3pNVz1F/init.js
+||kron4.com/CvbtpUrj/init.js
 ||ktla.com/CvbtpUrj/init.js
 ||lancome-usa.com/IZ/PXq99AlOxk/init.js
 ||lmtonline.com/413gkwMT/init.js
@@ -56362,6 +56394,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||logcollector.note.com^
 ||logql.yahoo.co.jp^
 ||m-oo-m.com/data/report/
+||m-tag.tver.jp^
 ||majikichi.com/js/tracking.js
 ||mangaraw.to/api/v1/view/
 ||masutabe.info/js/access.js
