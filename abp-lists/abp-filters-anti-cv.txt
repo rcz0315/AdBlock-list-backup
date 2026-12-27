@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: YPZHRYch8ABj6nhLeNaIEA
-! Version: 202612260652
+! Checksum: D7GFooepOwrXAZRvfPRYiw
+! Version: 202612270942
 ! Title: ABP filters
-! Last modified: 26 Dec 2026 06:52 UTC
+! Last modified: 27 Dec 2026 09:42 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -569,6 +569,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||aliveharbor.me^
 ||alivelinen.com^
 ||aliveorchid.com^
+||alivequail.com^
 ||aliverock.pro^
 ||alpacaearth.org^
 ||alpacalotus.com^
@@ -634,15 +635,18 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||awarecrown.com^
 ||awareroad.info^
 ||awaretomato.com^
+||awesomedahlia.com^
 ||awesomemusic.org^
 ||awesomeoval.info^
 ||awesomeoval.me^
 ||badgerflower.mobi^
 ||badgerflower.pro^
+||badgerrose.me^
 ||badgertulip.com^
 ||bahpartridge.com^
 ||bahpfftunder.com^
 ||balanceddesert.com^
+||balancedgalaxy.com^
 ||balancedpasta.info^
 ||balancedtrail.pro^
 ||bamboolake.me^
@@ -682,6 +686,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||boldflax.com^
 ||boldpasta.me^
 ||bonsaidahlia.com^
+||bonsaidrizzle.info^
 ||boohoonor.com^
 ||boohooonly.com^
 ||boowithout.com^
@@ -705,6 +710,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||bravecoral.com^
 ||bravefork.com^
 ||bravejersey.mobi^
+||bravezebra.pro^
 ||breakaha.com^
 ||breezybamboo.com^
 ||breezyfoam.pro^
@@ -742,6 +748,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||calmantler.com^
 ||calmcactus.pro^
 ||calmjacket.com^
+||calmorchid.info^
 ||camelwaterfall.com^
 ||candidpick.com^
 ||capablearea.com^
@@ -752,6 +759,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||capablepotato.com^
 ||capablescarf.me^
 ||carefulbasket.com^
+||carefulbasket.mobi^
 ||carefulcoffee.info^
 ||carefulcoffee.org^
 ||carefulorchid.com^
@@ -824,6 +832,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||cleverbasin.com^
 ||cleverdonut.biz^
 ||cleverdonut.pro^
+||cleverflame.pro^
 ||clothfarm.com^
 ||cloudyagate.com^
 ||cloudybakery.com^
@@ -832,6 +841,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||cloudybarn.com^
 ||cloudylemon.pro^
 ||cloudylinen.biz^
+||cloudypasta.info^
 ||coastbranch.mobi^
 ||coastspark.pro^
 ||colorfulalmond.com^
@@ -1023,6 +1033,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||fairpiano.com^
 ||falconcave.com^
 ||falcondrizzle.mobi^
+||falconnight.com^
 ||famousazalea.com^
 ||famousrabbit.com^
 ||fancyaster.mobi^
@@ -1132,15 +1143,18 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||grandband.biz^
 ||grandband.pro^
 ||grandbook.pro^
+||grandzebra.me^
 ||grassmoss.com^
 ||grassviolet.com^
 ||gratefulcarbon.com^
 ||gratefulcrane.pro^
 ||gratefuldawn.com^
+||gratefuldonut.me^
 ||gratefulfinch.com^
 ||gratefulhill.biz^
 ||gratefulmeadow.info^
 ||greatboard.info^
+||greatcello.com^
 ||greatchime.mobi^
 ||greatkitten.biz^
 ||greatlyamid.com^
@@ -1160,6 +1174,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||harmfulnow.com^
 ||healthylark.biz^
 ||healthylark.info^
+||healthypapaya.pro^
 ||heatherlilac.biz^
 ||heatherlotus.com^
 ||heatherocean.info^
@@ -1224,6 +1239,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||islandbirch.pro^
 ||islandglade.biz^
 ||jollybelt.pro^
+||jollymarble.com^
 ||jollypine.biz^
 ||joviallysafely.com^
 ||joyousbead.biz^
@@ -1381,8 +1397,10 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||naturaltoast.com^
 ||nearinasmuch.com^
 ||nearlyfooeyminus.com^
+||neatbasket.info^
 ||neatbread.com^
 ||neatcosmos.com^
+||neatjacket.com^
 ||neatpiano.com^
 ||neatpine.com^
 ||neatwheel.com^
@@ -1519,6 +1537,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||quartzlotus.com^
 ||quickangle.me^
 ||quickclover.com^
+||quickflax.com^
 ||quicktiger.info^
 ||quickwillow.com^
 ||quiet-beggar.site^
@@ -1529,6 +1548,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||rabbitbloom.com^
 ||rabbitcloud.info^
 ||rabbitplant.com^
+||rabbitpond.mobi^
 ||rabbitquartz.com^
 ||raccoonrain.com^
 ||radiantack.com^
@@ -1548,6 +1568,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||reindeermaple.biz^
 ||reindeermaple.mobi^
 ||reindeersea.com^
+||reliablebrick.com^
 ||reliablecandle.com^
 ||reliablecherry.com^
 ||reliablecrown.com^
@@ -1580,6 +1601,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||ruleacidly.com^
 ||rundowndeep.com^
 ||safe-load.xyz^
+||salmonearth.com^
 ||sandpine.me^
 ||sandsnow.info^
 ||sansmadly.com^
@@ -1670,6 +1692,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||soreferret.com^
 ||spaceaster.com^
 ||sparkbeach.me^
+||sparksunset.org^
 ||specialbeanie.com^
 ||specialflame.me^
 ||specialflame.mobi^
@@ -1775,6 +1798,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||tribegadzooks.com^
 ||trivialblowgun.com^
 ||tulipaspen.com^
+||tulipmaple.com^
 ||tulipstone.biz^
 ||tulipstone.info^
 ||tunahill.com^
@@ -1849,6 +1873,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||waterfallalder.com^
 ||waterfallplain.com^
 ||wavesnow.pro^
+||weatherfern.pro^
 ||weatherheath.info^
 ||whalebrook.me^
 ||whaledrizzle.com^
@@ -1885,6 +1910,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||withouthuzzah.com^
 ||withreadily.com^
 ||wolfsnow.biz^
+||woodcomet.com^
 ||woodfrost.info^
 ||woodsunset.com^
 ||wootscratch.com^
