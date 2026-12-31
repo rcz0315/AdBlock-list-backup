@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: vuJk+nFD1XXHN8AxiXDLAw
-! Version: 202612300732
+! Checksum: tH76psXZPS4KNuB+eUhlGw
+! Version: 202612310732
 ! Title: ABP filters
-! Last modified: 30 Dec 2026 07:32 UTC
+! Last modified: 31 Dec 2026 07:32 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -499,7 +499,7 @@ threenow.co.nz#$#override-property-read Object.prototype.adConfigId undefined; j
 marketwatch.com,wsj.com#$#abort-on-property-write window.__buildAd;
 marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="container"]' 'div>span'
 ! #CV-1364
-||html-load.com^$script,xmlhttprequest,domain=convertcase.net|manta.com|wfmz.com|golf-live.at|eurointegration.com.ua|sourceforge.net|bab.la|pons.com|loawa.com|gazetaprawna.pl|malaymail.com|winfuture.de|dictionary.cambridge.org|collinsdictionary.com|sankei.com|timesofindia.indiatimes.com|gutefrage.net|tz.de
+||html-load.com^$script,xmlhttprequest,domain=convertcase.net|manta.com|wfmz.com|golf-live.at|eurointegration.com.ua|sourceforge.net|bab.la|pons.com|loawa.com|gazetaprawna.pl|malaymail.com|winfuture.de|dictionary.cambridge.org|collinsdictionary.com|sankei.com|timesofindia.indiatimes.com|tz.de
 ||error-report.com^$domain=sourceforge.net|bab.la|pons.com|loawa.com|gazetaprawna.pl|malaymail.com|tz.de|winfuture.de|gutefrage.net|dictionary.cambridge.org|huffpost.com|collinsdictionary.com|sankei.com|timesofindia.indiatimes.com|picrew.me
 ||cdn.jsdelivr.net/gh/ad-shield/
 ||07c225f3.online^
@@ -596,6 +596,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||amusedanswer.com^
 ||amusedaspen.mobi^
 ||amusedaster.me^
+||amusedcactus.com^
 ||amuseddish.com^
 ||amusedflower.info^
 ||amusedlamp.com^
@@ -661,6 +662,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||balanceddesert.com^
 ||balancedgalaxy.com^
 ||balancedpasta.info^
+||balancedradish.pro^
 ||balancedrose.com^
 ||balancedtrail.pro^
 ||bamboolake.me^
@@ -676,6 +678,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||beetleflower.info^
 ||bestangle.me^
 ||bestangle.pro^
+||bestborder.biz^
 ||bestdahlia.com^
 ||besteagle.info^
 ||bestzebra.mobi^
@@ -732,6 +735,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||breakaha.com^
 ||breezequartz.com^
 ||breezybamboo.com^
+||breezybucket.com^
 ||breezyfoam.pro^
 ||breezyiron.biz^
 ||breezyiron.mobi^
@@ -801,10 +805,12 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||caringhill.pro^
 ||caringmango.pro^
 ||caringmink.com^
+||caringpearl.com^
 ||caringsnow.com^
 ||caringyarn.pro^
 ||cashcharming.com^
 ||casualcitrus.biz^
+||casuallotus.com^
 ||casualviolet.com^
 ||casualyarn.com^
 ||caveheath.pro^
@@ -854,6 +860,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||clearparcel.me^
 ||clearparcel.pro^
 ||clearrobin.com^
+||cleverbasin.biz^
 ||cleverbasin.com^
 ||cleverdonut.biz^
 ||cleverdonut.pro^
@@ -915,6 +922,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||css-load.com^
 ||cuddlybeside.com^
 ||cuddlyruddy.com^
+||curiousbarn.com^
 ||curiousbath.biz^
 ||curiousbirch.mobi^
 ||curiouscanvas.info^
@@ -926,6 +934,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||cutletyet.com^
 ||cyclonebamboo.com^
 ||cyclonebreeze.me^
+||cyclonecactus.com^
 ||cycloneforest.info^
 ||cyclonesand.com^
 ||d133n8jka28gzu.cloudfront.net^
@@ -1001,6 +1010,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||eagercandy.com^
 ||eagercarrot.com^
 ||eagerdish.org^
+||eagerorange.biz^
 ||eagleblossom.com^
 ||eaglequartz.pro^
 ||easyearth.biz^
@@ -1043,6 +1053,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||excitedcanoe.com^
 ||excitedfarm.com^
 ||excitedloaf.com^
+||excitedriver.pro^
 ||expertcaterers.com^
 ||expertminus.com^
 ||eyelinerfrom.com^
@@ -1157,6 +1168,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||gloriouscarpet.com^
 ||gloriouscookie.pro^
 ||gloriousdenim.pro^
+||gloriousfarm.com^
 ||glowingcrayon.com^
 ||glowinghoney.mobi^
 ||glowingstream.com^
@@ -1203,6 +1215,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||gutphewlittleoddly.com^
 ||hairyalligatorviolently.com^
 ||handyalloy.info^
+||handybonsai.com^
 ||handybottle.com^
 ||handykayak.com^
 ||handyonion.com^
@@ -1310,6 +1323,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||lazilytoo.com^
 ||legalendowmad.com^
 ||lendhassle.com^
+||leopardbirch.com^
 ||leopardmoss.com^
 ||libelintent.com^
 ||libelzowie.com^
@@ -1368,6 +1382,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||lovingmelon.biz^
 ||lovingmetal.com^
 ||lovingplant.biz^
+||lovingpocket.com^
 ||lovingwave.biz^
 ||luckycactus.pro^
 ||lunaform.site^
@@ -1505,6 +1520,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||parrotforest.biz^
 ||parrotforest.info^
 ||parrotforest.me^
+||parrotthunder.mobi^
 ||partridgepuny.com^
 ||peacefulcandy.me^
 ||peacefulcandy.org^
@@ -1590,6 +1606,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||quahowever.com^
 ||quaigloo.com^
 ||quailtree.com^
+||quartzfrost.info^
 ||quartzlotus.com^
 ||quickangle.me^
 ||quickclover.com^
@@ -1599,6 +1616,8 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||quiet-beggar.site^
 ||quietlotus.info^
 ||quietlythough.com^
+||quietmaple.info^
+||quietmaple.mobi^
 ||quietnight.info^
 ||quietspoon.biz^
 ||quitcertify.com^
@@ -1645,12 +1664,15 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||ringwhen.com^
 ||ring.worldhistory.org^
 ||robinorchid.com^
+||robinspring.com^
 ||robustbass.com^
 ||robustbike.mobi^
 ||robustcandle.biz^
 ||robustkettle.info^
 ||robustlamp.com^
 ||robustloaf.com^
+||robustoval.com^
+||robustspice.mobi^
 ||robustwillow.org^
 ||rogerouch.com^
 ||rosespark.info^
@@ -1734,6 +1756,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||snowwaterfall.com^
 ||sobersport.com^
 ||socksince.com^
+||softazalea.com^
 ||softbrass.com^
 ||softlyacrossany.com^
 ||softlyextremely.com^
@@ -1763,6 +1786,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||specialflame.mobi^
 ||specialkayak.com^
 ||specialllama.com^
+||specialvelvet.com^
 ||speleologic.com^
 ||spherebranch.com^
 ||spherecave.com^
@@ -1772,6 +1796,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||spikeearrings.com^
 ||splendidanise.com^
 ||splendidaspen.com^
+||splendidcello.info^
 ||splendidlinen.com^
 ||splendidraven.org^
 ||splendidstone.com^
@@ -1896,6 +1921,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||unusedpuny.com^
 ||upbeatbut.com^
 ||upbeatdualyahoo.com^
+||upbeatflag.com^
 ||upbeatmeadow.com^
 ||upbeatpearl.com^
 ||upbeatpuppy.com^
@@ -2000,6 +2026,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||youngbonnet.com^
 ||youngcrayon.me^
 ||youngdawn.com^
+||youngmelon.com^
 ||youngpencil.pro^
 ||yowzabrr.com^
 ||yowzagently.com^
@@ -2022,7 +2049,7 @@ manta.com#$#abort-on-property-write YXNfZXNzZW50aWFsbWFudGEuY29t; abort-on-prope
 bab.la,collinsdictionary.com,dictionary.cambridge.org,gazetaprawna.pl,gutefrage.net,loawa.com,sourceforge.net,tz.de,winfuture.de#$#event-override message trusted /unfilled/; event-override visibilitychange disable;
 convertcase.net,eurointegration.com.ua,golf-live.at,manta.com,wfmz.com#$#abort-current-inline-script Symbol error-report.com
 dictionary.cambridge.org,malaymail.com#$#abort-current-inline-script setTimeout /error-report.com/
-bab.la,collinsdictionary.com,dictionary.cambridge.org,gazetaprawna.pl,gutefrage.net,huffpost.com,loawa.com,malaymail.com,sankei.com,sourceforge.net,timesofindia.indiatimes.com,tz.de,winfuture.de#$#blob-override '/.*/' ''
+bab.la,collinsdictionary.com,dictionary.cambridge.org,gazetaprawna.pl,huffpost.com,loawa.com,malaymail.com,sankei.com,sourceforge.net,timesofindia.indiatimes.com,tz.de,winfuture.de#$#blob-override '/.*/' ''
 bab.la,dictionary.cambridge.org,gazetaprawna.pl,loawa.com,malaymail.com,sourceforge.net#$#override-property-read window.confirm noopFunc
 dictionary.cambridge.org,loawa.com,malaymail.com#$#abort-current-inline-script setTimeout /EventTarget.*prototype.*addEventListener.*Map/
 collinsdictionary.com,gutefrage.net,pons.com#$#json-override isActive false hasActiveAutoRecovery
@@ -2051,6 +2078,7 @@ timesofindia.indiatimes.com,winfuture.de#$#override-property-read Date.now noopF
 gutefrage.net,timesofindia.indiatimes.com,tz.de,winfuture.de#$#abort-on-property-write window.confirm
 gutefrage.net,timesofindia.indiatimes.com,tz.de,winfuture.de#$#abort-on-property-write window.alert
 timesofindia.indiatimes.com,tz.de,winfuture.de#$#override-property-read Element.prototype.remove noopFunc
+gutefrage.net#@$#override-property-read window.requestIdleCallback undefined
 bab.la##[data-iaw="container"]
 bab.la##[data-google-query-id]
 bab.la##iframe[src^="data:text/html;base64,"][style*="z-index:2147483647"] {remove:true;}
@@ -3099,6 +3127,9 @@ robbreport.com,artnews.com,vibe.com,euronews.com,savvytime.com,radio-australia.o
 reuters.com,u.gg,financialpost.com,kuruma-news.jp,lfpress.com,montrealgazette.com,nationalpost.com,thestarphoenix.com,windsorstar.com#$#replace-outbound-value Array.prototype.join '/^isActive$/' isUnregistered
 signupgenius.com,reuters.com,baseball-reference.com,fragrantica.com,pro-football-reference.com,wow-professions.com,basketball-reference.com,aljazeera.com#$#replace-outbound-value JSON.stringify /^false$/ true
 bandsintown.com,icy-veins.com,kprofiles.com,momtastic.com,myinstants.com,superherohype.com,u.gg#$#array-override includes /^false$/ true
+/^https:\/\/[^\/]+\/[a-zA-Z0-9]+\/[a-zA-Z0-9]+\/[a-zA-Z0-9]+\/[a-zA-Z0-9_-]{12,}\.js$/$script,third-party,match-case,domain=fantasyfootballscout.co.uk|nextchessmove.com|famousbirthdays.com|nameberry.com
+||cardgames.io/shared/lib/fstar-shield.js$script
+/script/Y2FyZGdhbWVzLmlv.js$script,third-party,domain=cardgames.io
 reuters.com#$#abort-current-inline-script document.createElement /adshieldScript|as_essential/
 reuters.com#$#abort-current-inline-script document.currentScript /level:.essential/
 reuters.com#$#replace-outbound-value atob /^[[].{30,}/ []
@@ -3217,8 +3248,8 @@ aternos.org#$#replace-argument document.querySelector 0 JhDBwAcDYbiVU nonexisten
 ||page-kit.io^$domain=minecraftskins.com
 ||minecraftskins.com^$csp=script-src-attr 'none'
 minecraftskins.com#$#replace-argument document.querySelector 0 pk/ nonexistent; replace-argument document.querySelector 0 page-kit.io/sdk.js nonexistent; override-property-read as_loader_version true
-4runner6g.com,artnews.com,az-online.de,bronco6g.com,broncosportforum.com,calgaryherald.com,calgarysun.com,caminteresse.fr,canada.com,canadaradiostations.com,canoe.com,carsized.com,civicx.com,civicxi.com,collinsdictionary.com,cults3d.com,cybertruckownersclub.com,dictionary.cambridge.org,driving.ca,ecouter-en-direct.com,edmontonjournal.com,edmontonsun.com,emisoras-puertorico.com,euronews.com,f150gen14.com,f150lightningforum.com,femmeactuelle.fr,financialpost.com,fmradiofree.com,funandnews.de,gamebanana.com,gumtree.com,hna.de,index.hr,integraforums.com,intelligencer.ca,internetradio-horen.de,internetradio-schweiz.ch,jeepgladiatorforum.com,jlwranglerforums.com,laleggepertutti.it,last.fm,leaderpost.com,lfpress.com,macheforum.com,makeitmeme.com,mavericktruckclub.com,meteovista.be,montrealgazette.com,movie-locations.com,mustang6g.com,mustang7g.com,myinstants.com,mytuner-radio.com,nationalpost.com,nemzetisport.hu,nissanzclub.com,onlineradiobox.com,ontariofarmer.com,ottawacitizen.com,ottawasun.com,pcgamesn.com,pembrokeobserver.com,people.com,programme-tv.net,programme.tv,puckpedia.com,radio-ao-vivo.com,radio-australia.org,radio-belgie.be,radio-canada-online.com,radio-danmark.dk,radio-dominicana.com,radio-ecuador.org,radio-en-ligne.fr,radio-en-vivo.mx,radio-espana.es,radio-hk.com,radio-hrvatska.com,radio-italiane.it,radio-korea.com,radio-maroc.org,radio-nederland.nl,radio-new-zealand.co.nz,radio-norge.org,radio-osterreich.at,radio-philippines.com,radio-polska.pl,radio-singapore.com,radio-south-africa.co.za,radio-stations.co.nz,radio-suomi.com,radio-sveriges.se,radio-thai.com,radio-ua.com,radio-uk.co.uk,radioindia.in,radioindonesia.org,radiojapan.org,radiomalaysia.org,radios-argentinas.org,radios-bolivia.com,radios-chilenas.com,radios-guatemala.com,radios-online.pt,radios-uruguay.com,radios-venezuela.com,radiosdelperu.com.pe,radiosdelperu.pe,radiotaiwan.tw,ranger5g.com,ranger6g.com,recorder.ca,rivianforums.com,robbreport.com,sat24.com,satkurier.pl,savvytime.com,seriouseats.com,slateforums.com,speisekarte.de,standard-freeholder.com,stocktwits.com,taycanforum.com,thegrowthop.com,theprovince.com,thestarphoenix.com,thetarotguide.com,thewhig.com,timminspress.com,tj.news,torontosun.com,uppercutmma.com,vancouversun.com,variety.com,vibe.com,voici.fr,watchuseek.com,welt.de,windsorstar.com,wykop.pl#$#replace-outbound-value String.prototype.split '/(return![A-Za-z0-9_$]{1,4}[(][a-z][)])&&(?=[A-Za-z0-9_$]{1,4}[(]"_"[)][?]null:[A-Za-z0-9_$]{1,4}[(][a-z][)])/' '$1||' '' 1
-4runner6g.com,artnews.com,az-online.de,bronco6g.com,broncosportforum.com,calgaryherald.com,calgarysun.com,caminteresse.fr,canada.com,canadaradiostations.com,canoe.com,carsized.com,civicx.com,civicxi.com,collinsdictionary.com,cults3d.com,cybertruckownersclub.com,dictionary.cambridge.org,driving.ca,ecouter-en-direct.com,edmontonjournal.com,edmontonsun.com,emisoras-puertorico.com,euronews.com,f150gen14.com,f150lightningforum.com,femmeactuelle.fr,financialpost.com,fmradiofree.com,funandnews.de,gamebanana.com,gumtree.com,hna.de,index.hr,integraforums.com,intelligencer.ca,internetradio-horen.de,internetradio-schweiz.ch,jeepgladiatorforum.com,jlwranglerforums.com,laleggepertutti.it,last.fm,leaderpost.com,lfpress.com,macheforum.com,makeitmeme.com,mavericktruckclub.com,meteovista.be,montrealgazette.com,movie-locations.com,mustang6g.com,mustang7g.com,myinstants.com,mytuner-radio.com,nationalpost.com,nemzetisport.hu,nissanzclub.com,onlineradiobox.com,ontariofarmer.com,ottawacitizen.com,ottawasun.com,pcgamesn.com,pembrokeobserver.com,people.com,programme-tv.net,programme.tv,puckpedia.com,radio-ao-vivo.com,radio-australia.org,radio-belgie.be,radio-canada-online.com,radio-danmark.dk,radio-dominicana.com,radio-ecuador.org,radio-en-ligne.fr,radio-en-vivo.mx,radio-espana.es,radio-hk.com,radio-hrvatska.com,radio-italiane.it,radio-korea.com,radio-maroc.org,radio-nederland.nl,radio-new-zealand.co.nz,radio-norge.org,radio-osterreich.at,radio-philippines.com,radio-polska.pl,radio-singapore.com,radio-south-africa.co.za,radio-stations.co.nz,radio-suomi.com,radio-sveriges.se,radio-thai.com,radio-ua.com,radio-uk.co.uk,radioindia.in,radioindonesia.org,radiojapan.org,radiomalaysia.org,radios-argentinas.org,radios-bolivia.com,radios-chilenas.com,radios-guatemala.com,radios-online.pt,radios-uruguay.com,radios-venezuela.com,radiosdelperu.com.pe,radiosdelperu.pe,radiotaiwan.tw,ranger5g.com,ranger6g.com,recorder.ca,rivianforums.com,robbreport.com,sat24.com,satkurier.pl,savvytime.com,seriouseats.com,slateforums.com,speisekarte.de,standard-freeholder.com,stocktwits.com,taycanforum.com,thegrowthop.com,theprovince.com,thestarphoenix.com,thetarotguide.com,thewhig.com,timminspress.com,tj.news,torontosun.com,uppercutmma.com,vancouversun.com,variety.com,vibe.com,voici.fr,watchuseek.com,welt.de,windsorstar.com,wykop.pl#$#replace-argument TextEncoder.prototype.encode 0 '/(return![A-Za-z0-9_$]{1,4}[(][a-z][)])&&(?=[A-Za-z0-9_$]{1,4}[(]"_"[)][?]null:[A-Za-z0-9_$]{1,4}[(][a-z][)])/' '$1||'
+4runner6g.com,artnews.com,az-online.de,bronco6g.com,broncosportforum.com,calgaryherald.com,calgarysun.com,caminteresse.fr,canada.com,canadaradiostations.com,canoe.com,carsized.com,civicx.com,civicxi.com,collinsdictionary.com,cults3d.com,cybertruckownersclub.com,dictionary.cambridge.org,driving.ca,ecouter-en-direct.com,edmontonjournal.com,edmontonsun.com,emisoras-puertorico.com,euronews.com,f150gen14.com,f150lightningforum.com,femmeactuelle.fr,financialpost.com,fmradiofree.com,funandnews.de,gamebanana.com,gumtree.com,gutefrage.net,hna.de,index.hr,integraforums.com,intelligencer.ca,internetradio-horen.de,internetradio-schweiz.ch,jeepgladiatorforum.com,jlwranglerforums.com,laleggepertutti.it,last.fm,leaderpost.com,lfpress.com,macheforum.com,makeitmeme.com,mavericktruckclub.com,meteovista.be,montrealgazette.com,movie-locations.com,mr2oc.com,mustang6g.com,mustang7g.com,myinstants.com,mytuner-radio.com,nationalpost.com,nemzetisport.hu,nissanzclub.com,oilprice.com,onlineradiobox.com,ontariofarmer.com,ottawacitizen.com,ottawasun.com,pcgamesn.com,pembrokeobserver.com,people.com,programme-tv.net,programme.tv,puckpedia.com,radio-ao-vivo.com,radio-australia.org,radio-belgie.be,radio-canada-online.com,radio-danmark.dk,radio-dominicana.com,radio-ecuador.org,radio-en-ligne.fr,radio-en-vivo.mx,radio-espana.es,radio-hk.com,radio-hrvatska.com,radio-italiane.it,radio-korea.com,radio-maroc.org,radio-nederland.nl,radio-new-zealand.co.nz,radio-norge.org,radio-osterreich.at,radio-philippines.com,radio-polska.pl,radio-singapore.com,radio-south-africa.co.za,radio-stations.co.nz,radio-suomi.com,radio-sveriges.se,radio-thai.com,radio-ua.com,radio-uk.co.uk,radioindia.in,radioindonesia.org,radiojapan.org,radiomalaysia.org,radios-argentinas.org,radios-bolivia.com,radios-chilenas.com,radios-guatemala.com,radios-online.pt,radios-uruguay.com,radios-venezuela.com,radiosdelperu.com.pe,radiosdelperu.pe,radiotaiwan.tw,ranger5g.com,ranger6g.com,recorder.ca,rivianforums.com,robbreport.com,sat24.com,satkurier.pl,savvytime.com,seriouseats.com,slateforums.com,speisekarte.de,standard-freeholder.com,stocktwits.com,taycanforum.com,thegrowthop.com,theprovince.com,thestarphoenix.com,thetarotguide.com,thewhig.com,timminspress.com,tj.news,torontosun.com,uppercutmma.com,vancouversun.com,variety.com,vibe.com,voici.fr,watchuseek.com,welt.de,windsorstar.com,wykop.pl#$#replace-outbound-value String.prototype.split '/(return![A-Za-z0-9_$]{1,4}[(][a-z][)])&&(?=[A-Za-z0-9_$]{1,4}[(]"_"[)][?]null:[A-Za-z0-9_$]{1,4}[(][a-z][)])/' '$1||' '' 1
+4runner6g.com,artnews.com,az-online.de,bronco6g.com,broncosportforum.com,calgaryherald.com,calgarysun.com,caminteresse.fr,canada.com,canadaradiostations.com,canoe.com,carsized.com,civicx.com,civicxi.com,collinsdictionary.com,cults3d.com,cybertruckownersclub.com,dictionary.cambridge.org,driving.ca,ecouter-en-direct.com,edmontonjournal.com,edmontonsun.com,emisoras-puertorico.com,euronews.com,f150gen14.com,f150lightningforum.com,femmeactuelle.fr,financialpost.com,fmradiofree.com,funandnews.de,gamebanana.com,gumtree.com,gutefrage.net,hna.de,index.hr,integraforums.com,intelligencer.ca,internetradio-horen.de,internetradio-schweiz.ch,jeepgladiatorforum.com,jlwranglerforums.com,laleggepertutti.it,last.fm,leaderpost.com,lfpress.com,macheforum.com,makeitmeme.com,mavericktruckclub.com,meteovista.be,montrealgazette.com,movie-locations.com,mr2oc.com,mustang6g.com,mustang7g.com,myinstants.com,mytuner-radio.com,nationalpost.com,nemzetisport.hu,nissanzclub.com,oilprice.com,onlineradiobox.com,ontariofarmer.com,ottawacitizen.com,ottawasun.com,pcgamesn.com,pembrokeobserver.com,people.com,programme-tv.net,programme.tv,puckpedia.com,radio-ao-vivo.com,radio-australia.org,radio-belgie.be,radio-canada-online.com,radio-danmark.dk,radio-dominicana.com,radio-ecuador.org,radio-en-ligne.fr,radio-en-vivo.mx,radio-espana.es,radio-hk.com,radio-hrvatska.com,radio-italiane.it,radio-korea.com,radio-maroc.org,radio-nederland.nl,radio-new-zealand.co.nz,radio-norge.org,radio-osterreich.at,radio-philippines.com,radio-polska.pl,radio-singapore.com,radio-south-africa.co.za,radio-stations.co.nz,radio-suomi.com,radio-sveriges.se,radio-thai.com,radio-ua.com,radio-uk.co.uk,radioindia.in,radioindonesia.org,radiojapan.org,radiomalaysia.org,radios-argentinas.org,radios-bolivia.com,radios-chilenas.com,radios-guatemala.com,radios-online.pt,radios-uruguay.com,radios-venezuela.com,radiosdelperu.com.pe,radiosdelperu.pe,radiotaiwan.tw,ranger5g.com,ranger6g.com,recorder.ca,rivianforums.com,robbreport.com,sat24.com,satkurier.pl,savvytime.com,seriouseats.com,slateforums.com,speisekarte.de,standard-freeholder.com,stocktwits.com,taycanforum.com,thegrowthop.com,theprovince.com,thestarphoenix.com,thetarotguide.com,thewhig.com,timminspress.com,tj.news,torontosun.com,uppercutmma.com,vancouversun.com,variety.com,vibe.com,voici.fr,watchuseek.com,welt.de,windsorstar.com,wykop.pl#$#replace-argument TextEncoder.prototype.encode 0 '/(return![A-Za-z0-9_$]{1,4}[(][a-z][)])&&(?=[A-Za-z0-9_$]{1,4}[(]"_"[)][?]null:[A-Za-z0-9_$]{1,4}[(][a-z][)])/' '$1||'
 canadaradiostations.com,fmradiofree.com,internetradio-horen.de,internetradio-schweiz.ch,mytuner-radio.com,onlineradiobox.com,radio-ao-vivo.com,radio-australia.org,radio-belgie.be,radio-canada-online.com,radio-danmark.dk,radio-dominicana.com,radio-ecuador.org,radio-en-ligne.fr,radio-en-vivo.mx,radio-espana.es,radio-hk.com,radio-hrvatska.com,radio-italiane.it,radio-korea.com,radio-maroc.org,radio-nederland.nl,radio-new-zealand.co.nz,radio-norge.org,radio-osterreich.at,radio-philippines.com,radio-polska.pl,radio-singapore.com,radio-south-africa.co.za,radio-stations.co.nz,radio-suomi.com,radio-sveriges.se,radio-thai.com,radio-ua.com,radio-uk.co.uk,radioindia.in,radioindonesia.org,radiojapan.org,radiomalaysia.org,radios-argentinas.org,radios-bolivia.com,radios-chilenas.com,radios-guatemala.com,radios-online.pt,radios-uruguay.com,radios-venezuela.com,radiosdelperu.com.pe,radiosdelperu.pe,radiotaiwan.tw,4runner6g.com,bronco6g.com,broncosportforum.com,civicx.com,civicxi.com,f150gen14.com,f150lightningforum.com,integraforums.com,jeepgladiatorforum.com,jlwranglerforums.com,macheforum.com,mustang6g.com,ranger5g.com,ranger6g.com,rivianforums.com,slateforums.com,taycanforum.com#$#replace-argument Reflect.get 1 isActive isUnregistered blob:
 tj.news,thetarotguide.com,taycanforum.com,robbreport.com,nationalpost.com,lfpress.com,gumtree.com,euronews.com,collinsdictionary.com,carsized.com,makeitmeme.com,nemzetisport.hu,pcgamesn.com,uppercutmma.com,4runner6g.com,bronco6g.com,broncosportforum.com,canadaradiostations.com,civicx.com,civicxi.com,f150gen14.com,f150lightningforum.com,fmradiofree.com,integraforums.com,internetradio-horen.de,internetradio-schweiz.ch,jeepgladiatorforum.com,jlwranglerforums.com,macheforum.com,mustang6g.com,mytuner-radio.com,onlineradiobox.com,radio-ao-vivo.com,radio-australia.org,radio-belgie.be,radio-canada-online.com,radio-danmark.dk,radio-dominicana.com,radio-ecuador.org,radio-en-ligne.fr,radio-en-vivo.mx,radio-espana.es,radio-hk.com,radio-hrvatska.com,radio-italiane.it,radio-korea.com,radio-maroc.org,radio-nederland.nl,radio-new-zealand.co.nz,radio-norge.org,radio-osterreich.at,radio-philippines.com,radio-polska.pl,radio-singapore.com,radio-south-africa.co.za,radio-stations.co.nz,radio-suomi.com,radio-sveriges.se,radio-thai.com,radio-ua.com,radio-uk.co.uk,radioindia.in,radioindonesia.org,radiojapan.org,radiomalaysia.org,radios-argentinas.org,radios-bolivia.com,radios-chilenas.com,radios-guatemala.com,radios-online.pt,radios-uruguay.com,radios-venezuela.com,radiosdelperu.com.pe,radiosdelperu.pe,radiotaiwan.tw,ranger5g.com,ranger6g.com,rivianforums.com,slateforums.com,calgaryherald.com,calgarysun.com,canada.com,canoe.com,driving.ca,edmontonjournal.com,edmontonsun.com,financialpost.com,ontariofarmer.com,ottawacitizen.com,ottawasun.com,theprovince.com,torontosun.com,vancouversun.com,caminteresse.fr,cybertruckownersclub.com,femmeactuelle.fr,laleggepertutti.it,oilprice.com,seriouseats.com,voici.fr#$#replace-outbound-value Array.prototype.join '/(JSON[[][a-zA-Z0-9_$]+[(][0-9]+[)]][(][a-zA-Z_$]{1,3}[)])===(JSON[[][a-zA-Z0-9_$]+[(][0-9]+[)]][(]Array[[][a-zA-Z0-9_$]+[(][0-9]+[)]][(][a-zA-Z_$]{1,3}[)][)])/' '$1!==$2'
 calgaryherald.com,calgarysun.com,canada.com,canoe.com,driving.ca,edmontonjournal.com,edmontonsun.com,financialpost.com,nationalpost.com,ontariofarmer.com,ottawacitizen.com,ottawasun.com,theprovince.com,tj.news,torontosun.com,vancouversun.com#$#replace-outbound-value Array.prototype.join '/([{][[][a-zA-Z_$]{1,3}[+][a-zA-Z_$]{1,3}][:][a-zA-Z_$]{1,3}[}]=[a-zA-Z_$]{1,3};if[(][^;]{0,30}?)===(JSON[[][a-zA-Z_$]{1,3}[(][0-9]+[)]][(][a-zA-Z_$]{1,3}[)])/' '$1!==$2'
@@ -3273,7 +3304,7 @@ youporn.com#$#abort-on-property-read zone_underplayer; abort-on-property-read zo
 pornhub.*,tube8.*#$#abort-on-property-read HTMLElement.prototype.attachShadow; override-property-read page_params.holiday_promo_prem true;
 theyarehuge.com#$#abort-on-property-read Element.prototype.attachShadow
 ! #CV-663
-thegatewaypundit.com,wltreport.com,wnd.com,100percentfedup.com,thelibertydaily.com,toptenz.net,thehayride.com,telexplorer.com.ar,americanlookout.com,protrumpnews.com,fastweather.com,naturalblaze.com,conservativegateway.com,welovetrump.com,feedsnorth.com,mamieastuce.com,beforeitsnews.com,procoinnews.com#$#replace-argument JSON.parse 0 /"unit_list_/ '"x_unit_list_'; replace-argument String.prototype.replace 0 '/^"(?:unit_list|observe)"$/' '"x"'; replace-argument JSON.parse 0 '/"(?:unit_[a-z0-9_]*list[a-z0-9_]*|observe_[a-z0-9]+|exclude_url_list|ad_to_(?:link|sprite))"/' '"x"'
+thegatewaypundit.com,wltreport.com,wnd.com,100percentfedup.com,thelibertydaily.com,toptenz.net,thehayride.com,telexplorer.com.ar,americanlookout.com,protrumpnews.com,fastweather.com,naturalblaze.com,conservativegateway.com,welovetrump.com,feedsnorth.com,mamieastuce.com,beforeitsnews.com,procoinnews.com#$#replace-argument JSON.parse 0 /"unit_list_/ '"x_unit_list_'; replace-argument String.prototype.replace 0 '/^"(?:unit_list|observe)"$/' '"x"'; replace-argument JSON.parse 0 '/"(?:unit_[a-z0-9_]*list[a-z0-9_]*|observe_[a-z0-9]+|exclude_url_list|ad_to_(?:link|sprite))"/' '"x"'; replace-argument JSON.parse 0 '/^[{].*"(?:sprite_width|link_redirect_url|[a-z0-9_]*unit_[a-z0-9_]*list|[a-z0-9_]*ad_to_sprite[a-z0-9_]*)".*[}]$/s' '{}'
 ! #CV-673
 hotmovs.com##div[class^="vda-closeplay"]
 beeg.com,hdzog.com,hotmovs.com,oral-amateure.com,upornia.com,voyeurhit.com#$#abort-on-property-write ads_priv
@@ -3640,7 +3671,7 @@ lukesitturn.com,voe.sx,xatovjatsosg.com#$#abort-on-property-write window.zfgload
 streamxtv.*,moviesapi.*,primewire.*,vidfast.*,vidlink.*#$#abort-on-property-read runPop; abort-current-inline-script TextEncoder /shown_at/;
 ||*.website/*^$xmlhttprequest,domain=knaben.xyz
 firestream.*,ext.to,hyhd.org,streamingnow.mov,knaben.xyz,vidsrc-embed.ru#$#abort-on-property-read Adcash
-firestream.*,frstream.life#$#prevent-listener mousedown /shown_at/; prevent-element-src-loading script /\\.(cfd|rest|cyou)\//; override-property-read ppc true; override-property-read AtcshAltNm noopFunc
+firestream.*,frstream.life#$#prevent-listener mousedown /shown_at/; prevent-element-src-loading script /\\.(cfd|rest|cyou)\//; override-property-read ppc true; override-property-read AtcshAltNm noopFunc false
 7reels.cc,actvid.*,cataz.*,cineb.*,himovies.sx,player.videasy.*,vidsrc.*,vidfast.*,vsembed.ru,movies2watch.*,movies4us.co,musichq.*,frstream.life,theflixertv.*#$#abort-on-property-write window.open; abort-current-inline-script addEventListener HTMLAllCollection;
 player.videasy.*,vidy.*#$#prevent-element-src-loading script /\/scripts\/ab\\.js/
 1afav.net,1film.to,279kzq8a4lqa0ddt7sfp825b0epdl922oqu6.fun,7us7m00f.fun,andyday-tv.lol,andydayz.*,animeheaven.*,bf0skv.org,boosterx.stream,camcaps.*,desi-porn.tube,dinisglows.com,dsvplay.com,emturbovid.com,extratorrent.st,fc2stream.*,flaswish.com,flemmix.*,flyflix.*,fmovies-co.net,fmovies.*,fmovies24-to.com,hltv.org,hqq.*,hyhd.org,hurawatch.*,jilliandescribecompany.com,jkanime.*,kaliscan.*,kaotic.com,krakenfiles.com,lauradaydo.com,lukesitturn.com,mdfx9dc8n.net,mediagraming.com,mixdrop.*,movearnpre.*,oneupload.*,pandamovies.org,primevid.*,putlocker.*,spankbang.com,streameeeeee.site,supervideo.cc,supjav.com,supremejav.com,tipfly.xyz,toflix.*,turbovidhls.com,ups2up.*,videasy.net,vidello.*,vidsuper.nevidply.com,vidsrc-embed.ru,vidwish.*,vixcloud.*,voe.sx,walterprettytheir.com,web.netmovies.*,xatovjatsosg.com,xprime.*,younetu.*,zgdpo8nr.fun,zxcstream.xyz#$#abort-on-property-write window.open
@@ -3703,9 +3734,11 @@ shinden.pl#$#abort-current-inline-script document.createElement popundersPerIP
 fbox.art,youtubetoany.com#$#abort-on-property-write zfgformats; abort-on-property-write window.open; abort-current-inline-script EventTarget.prototype.addEventListener 'delete window';
 attackertv.vip,movies2watch.*#$#abort-on-property-write zfgformats;
 putlocker.best#$#abort-current-inline-script Math.random _yyvciulw; abort-on-property-read aclib false;
+stellar.rip#$#abort-on-property-read aclib false
 streamex.sh#$#prevent-element-src-loading script /\/pop\\.js/
 tranny.one#$#abort-on-property-read trAdLibLoaded
-coflix.*,gbadosadl.com,topcinemaa.com,movies2watch.biz,fbox.art,attackertv.vip,cataz.stream,player.videasy.*,vidfast.*,embdmstrplayer.com,watchseries.*#$#abort-on-iframe-property-read open
+coflix.*,gbadosadl.com,topcinemaa.com,movies2watch.biz,stellar.rip,fbox.art,attackertv.vip,cataz.stream,player.videasy.*,vidfast.*,embdmstrplayer.com,watchseries.*#$#abort-on-iframe-property-read open
+stellar.rip#$#prevent-element-src-loading script /[/]api[/]ui[/]assets[/]/; prevent-window-open !/^about:blank\\s_blank\\spopup,width=1,height=1/
 noodlemagazine.com,ukdevilz.com#$#override-property-read zfgcodeloadedonclick 1
 stravers.live#$#json-prune list
 hentaipins.com,tube18.*#$#abort-current-inline-script pop_init; abort-on-property-read popundrCheck;
@@ -3772,7 +3805,7 @@ allpornflix.com#$#json-prune '[].props.videoPlayerAds [].props.postButtonAds'
 123av.com,123movierulz.*,38x.io,4khd.com,4meplayer.pro,5masterzzz.*,5movierulz2.*,5play.app,7movierulz1.*,7moviesrulz.*,aagmaal.com,abstream.to,adultclips.xyz,adultdvdparadise.com,adultgamescollector.com,alex71.com,allpornflix.com,allpornstream.com,animahd.com,ansembed.net,apksum.com,area.waffi.cloud,armcomix.com,av.seeks.cloud,aznocomics.com,bellezashot.com,bigbuttshubvideos.com,camsmut.com,cdn.hentaianimezone.com,cine.su,clickapi.net,cloudfam.io,cloudhostt.com,cloudwish.xyz,cmsdetect.com,comicsz.com,comix.to,content.st,cosplay18.pics,cpmlink.net,crypt.cybar.to,crystal-launcher.net,czzbgnw.com,datavaults.co,deemix.org,diostream.cc,dlhd.*,downloadyoutubesubtitles.com,dromendra.com,easyvidplayer.com,embed4me.com,embedseek.com,embedsports.top,ezplayer.me,familyporn.tv,favcomics.com,fbol.top,fikfap.com,fileserve.com,filespayouts.com,financeehelp.com,flixcdn.cyou,freeomovie.info,freexxx.to,fullxxxmovies.me,funlove.info,galaxyporn.net,getav.net,getmodsapk.cc,giobeqw.com,gosbagotui.com,gvhot.net,hentakugames.com,hianime.*,hianimez.*,hotchamas.com,hydrahd.com,iceporn.net,igram.world,iir.la,imagebam.com,jamespatterncamera.com,javhd.today,javplayer.cc,javsubidn.tv,jouasbgo.com,juliaeachsomeone.com,katestube.com,kecapku.com,kissanime.*,kreditexperte.online,linegee.net,lokerwfh.net,love4u.net,mangaberri.com,mangacherri.com,mangoporn.co,manhwahentai.me,masrawytrend.com,megatukmax.xyz,meong.club,mixzdrive.com,mmsi01.com,mmsi02.com,mntest.seeks.cloud,mobiletvshows.site,mountainpages.cc,movieruls.*,movierulz.*,movierulz2free.*,movierulzfree.*,movierulzs.*,movierulzwatch.*,movierulzz.*,movies4u.*,moviesrulz.*,moviesrulzfree.*,muchohentai.com,mygomp3.com,net11.cc,netflixporno.net,nhdapi.com,nhentai.to,nicomanga.com,nihonkuni.com,nomorflix.cc,nutripulse.one,nuvid.tv,nxprime.in,nyaa.land,oii.la,oisauh.com,onionplay.*,pahe.*,pandamovie.*,pandamovies.*,player.videasy.*,player2.cdnlivestream.xyz,player4me.*,porn4days.*,pornbusy.com,pornhottube.com,pornkino.cc,pornlib.*,pornslash.com,pornwatch.ws,pornx.to,primepages.sbs,primesrc.me,primesunny.click,primewire.*,puregirl.tv,rawinu.com,richpopup.com,rlx7.com,rootz.so,rpmlive.online,rule34porno.cc,rule34video.co,sassytube.com,seekplayer.vip,seekplays.com,selfhostt.com,sexiestpicture.com,shannoncoldalready.com,sharedwebs.com,shortnest.com,slaughtergays.com,smplace.com,speedporn.*,spencerdevs.xyz,ssdhostting.com,softarchive.download,stellarconductornexus.com,streamdesi.com,streamhls.to,streamporn.nl,streamvid.dev,sulasok.*,sulasokvid.*,sulasokvids.*,svstream.cc,swiftuploads.com,taboofox.com,techbixby.com,techbloogs.com,teknoasian.com,themepluginblog.com,themezon.net,totalsportekhd.st,tpi.li,travelironguide.com,tubeon.com,tubeon.net,tubewav.com,tutwuri.id,tvi.la,unicorn.asso.eu.org,upns.live,upns.online,vid-snap-player.com,vidara.to,vidfast.vc,vidlink.pro,vidnest.fun,vidnest.live,vidplayer.live,vids.st,vidsrc.*,vidsrc2.*,viduyy.com,vidzen.fun,vikingf1le.us.to,vipergirls.to,watchluna.com,watchluna.to,watchmoviesrulz.com,watchpornfree.*,watchxxxfree.pw,weloma.*,x-x-x.tube,xdabo.com,xh.video,xporn.mom,xsz-av.com,xtapes.me,xvideos-full.com,xvideos.com,xxxparodyhd.net,xxxscenes.net,xxxstream.me,y2down.cc,yeptube.*,yomovies.*,yt1s.com.co,ytapi.cc,zdrive.to,zflix.me#$#prevent-window-open /./
 ||link2usd.com/api/*/ad-network$xmlhttprequest
 onionplay.*#$#override-property-read scds 0
-streamingnow.mov,stellarconductornexus.com,youperv.com#$#override-property-read AtcshAltNm noopFunc
+streamingnow.mov,stellar.rip,stellarconductornexus.com,youperv.com#$#override-property-read AtcshAltNm noopFunc false
 xxxcinema.tube,hianimes.se,supernatural-spn.com,plplayer.online,kalarona.orgzokoanime.video#$#prevent-window-open /./ 1000
 cine.su#$#prevent-element-src-loading script '/0fdd0b'
 superflixapi.*,playerflix.*,myembed.*#$#prevent-window-open /^/
@@ -4106,7 +4139,6 @@ virginiatech.sportswar.com#$#hide-if-matches-xpath './/a[contains(@href,"bit.ly"
 hqq.to###thispays {remove:true;}
 hqq.to##iframe[class="ppxls_awersd"] {remove:true;}
 hqq.to###bigplaybutxt {remove:true;}
-thegatewaypundit.com#$#abort-on-property-read navigator.userAgent false; abort-current-inline-script JSON.parse /decodeURI/
 updown.*#$#timer-override 1 offsetHeight noop timeout
 updown.*#$#hide-if-matches-xpath '//div[contains(@style,"z-index: 2147483647")]/ancestor-or-self::*[1]'
 hurawatch.*#$#prevent-listener '/break;case \\$/';
@@ -4156,7 +4188,7 @@ alphaporno.com,crocotube.com,tubewolf.com,zedporn.com#$#hide-if-matches-xpath '/
 playerflix.*#$#hide-if-matches-xpath '//a[@target="_blank"][contains(@style,"2147483647")]'
 gearspace.com#$#hide-if-matches-xpath '//a[contains(@class,"samBgBannerItem") or contains(@class,"samBgCoverItem")]'
 kaa.lt#$#hide-if-matches-xpath '//div[div[contains(@class,"show-item")][.//div[contains(@class,"native-ad-cover")] or .//iframe]] | //div[contains(@class,"v-system-bar")][a[contains(@href,"/d.php?z=")]] | //a[contains(@class,"v-list-item")][contains(@href,"/d.php?z=") or contains(@class,"romantic-highlight")]'
-streamcash.to#$#override-property-read AtcshAltNm noopFunc; json-override 'gv xh' null 'vid src'
+streamcash.to#$#override-property-read AtcshAltNm noopFunc false; json-override 'gv xh' null 'vid src'
 streamcash.to##[doskip]
 coincodex.com##app-root > app-placeholder-debug + div:not([class*=\"-\"])
 coincodex.com##app-sidebar-skyscraper
@@ -4222,7 +4254,7 @@ gaystream.pw##.a-box
 4gay.fans,gaystream.pw#$#simulate-mouse-event '#overlay .overlay-close > button'
 pornbaker.com#$#hide-if-matches-xpath '//div[contains(@id,"-ver2") or contains(@id,"boxes-mobile")]|id("inactivity-banner")|id("special-block")/..'
 yomi.to#$#abort-current-inline-script localStorage unloaded_at
-eztv.yt,shuttletv.pk,cricwatch.*,tennisonline.*,strcsh.xyz,uqload.*,dlstreams.pk,dramavideo.se,posamari.me,powwideo.*,sololatino.net#$#abort-on-property-read AtcshAltNm
+eztv.yt,shuttletv.pk,cricwatch.*,tennisonline.*,strcsh.xyz,uqload.*,dlstreams.pk,dramavideo.se,posamari.me,powwideo.*,sololatino.net#$#abort-on-property-read AtcshAltNm false
 seen.st#$#json-prune 'ads banners extra gate smartlink'
 seen.st#$#prevent-listener '' loadStartAds
 cum.st#$#prevent-element-src-loading iframe /ag_custom_vlmspot/
@@ -4232,6 +4264,11 @@ myreadingmanga.info#$#hide-if-matches-xpath '//div[contains(@class,"entry-conten
 asiansex.life#$#abort-current-inline-script document.dispatchEvent script_url
 asiansex.life#$#hide-if-matches-xpath '//div[contains(@class,"full-bn")][.//img[contains(@src,".php?")]] | //div[@id="spotholder"][.//img[contains(@src,".php?")]]'
 viper.to#$#abort-current-inline-script Document.prototype.createElement 'var pick = banners'
+||stellar.rip/api/ui/assets/*$script
+||stats.mapple.fun^$xmlhttprequest,ping,domain=stellar.rip
+thothd.com#$#abort-on-property-read player_obj.conf.protect_block_html
+||thothd.com/cdn/ads-loader.js^$script
+||thothd.com/ads/native/
 ! Video ads
 3movs.com#$#override-property-read adman_preroll_disabled 1
 xhamster.*,xhamster1.desi,xhamster2.com,xhamster3.com,xhamster19.com,xhaccess.com,xhopen.com,xhbig.com,xhvid.com,xhtotal.com,xhofficial.com,xhspot.com,megaxh.com,xhwebsite.com#$#replace-xhr-response <Ad <Xd VAST; replace-fetch-response <Ad <Xd VAST
@@ -4489,6 +4526,8 @@ onvista.de#$#hide-if-contains /^W[^a-z]*e[^a-z]*r[^a-z]*b[^a-z]*u[^a-z]*n[^a-z]*
 ||xnxx-sexfilme.com/*froload.js?v=2^$domain=xnxx-sexfilme.com
 ||pushpad.xyz^$third-party,domain=xnxx-sexfilme.com
 chip.de##a:has(img[src*="quadro.burda-forward.de/ctf/"][alt=""]:not([srcset]):not([loading]):not([data-hk]):not([data-qa-channel-promo-banner-image]))
+windowspro.de##.wip-node-content .field--name-body > div:has(> span > div[id]):has(> script)
+windowspro.de##article.node--view-mode-teaser:not([class*="node--type-"])
 ! *** abp-filters-anti-cv:hebrew.txt ***
 ! #CV-890
 sheee.co.il,walla.co.il##iframe[id]:not([src])[frameborder="0"][scrolling="no"]:not(#rufous-sandbox)
@@ -4954,7 +4993,7 @@ cliphubs.com,viet69hayz.club#$#abort-current-inline-script document.addEventList
 /player/html.php?aid=*&video_id=*&referer=https*xnhau.hot*^$domain=xnhau.tax
 pxhero.net#$#cookie-remover ads_num true
 truyenfull.live#$#override-property-read ads_show 0
-giovang.cash#$#json-prune 0.default_ads_video
+giovang.click#$#json-prune 0.default_ads_video
 play.vlstream.net#$#override-property-read funcJWonReadyVAST noopFunc; override-property-read funcGetvastAdx noopFunc
 vlxx.*##[id$="-adx"], .banner-preload, .catfish-top, .catfish-bottom
 ! Popup/Popunder/Clickunder
@@ -4966,12 +5005,12 @@ anime47.best,clipvn.click,comong.info,forum.timfshare.com,sexhihi3x.com,honghotd
 metruyenchu.com#$#abort-on-property-write window.onclick
 linkneverdie.net,linkneverdie.top,linkneverdie2.com#$#abort-current-inline-script document.createElement optad; abort-on-property-read pushOnPageGala
 viet69z.top#$#abort-on-property-read Math.round
-buomtv.guru,xxxphim.club,animehay18.site,cliphot69.digital,phimsexsuong3x.net,damconuong.cafe,demo.14412882.com,doctruyen3qhub.co,dualeotruyenet.com,hentaivkl.pro,hhtq5.vip,qmanga.art,javtiful.com,luottruyen22.com,lxmanga.top,misskon.com,sexmupxinh.cc,phim18hd.site,www.baprang4.com,hotphimxxxhay.com,quatvn.here,sayhentai.cx,solisearch.net,sexdiary.club,streamvl.top,truyenqqko.com,truyenvn.sbs,vevocloud.com,viet69.be,viet69vn.at,sexviet88z.org,www.sieutamphim.tech,yurineko.*#$#abort-current-inline-script WebAssembly instantiate
-javgiga.wordpress.com,www.baprang4.com#$#abort-on-property-read localStorage
+buomtv.guru,sexfullhd.com,animehay18.site,cliphot69.digital,phimsexsuong3x.net,damconuong.cafe,demo.14412882.com,doctruyen3qhub.co,dualeotruyenet.com,hentaivkl.pro,hhtq5.vip,qmanga.art,javtiful.com,luottruyen22.com,lxmanga.top,misskon.com,sexmupxinh.net,phim18hd.site,www.baprang5.com,hotphimxxxhay.com,quatvn.here,sayhentai.cx,solisearch.net,sexdiary.club,streamvl.top,truyenqqko.com,truyenvn.sbs,vevocloud.com,viet69.be,viet69vn.at,sexviet88z.org,www.sieutamphim.tech,yurineko.*#$#abort-current-inline-script WebAssembly instantiate
+javgiga.wordpress.com,www.baprang5.com#$#abort-on-property-read localStorage
 xnhau.tax#$#prevent-listener click /acquirecardedsullen|POPUNDER_INTERVAL|lastPopunderTime/; abort-current-inline-script document.addEventListener lastPopunderTime;
 xnhau.tax#$#prevent-window-open /^/
 animevietsub.zone,animevietsub.zone,tram3d.cam#$#abort-current-inline-script eval $._Eu
-www.baprang4.com#$#abort-current-inline-script document.createElement script
+www.baprang5.com#$#abort-current-inline-script document.createElement script
 dualeotruyenet.com#$#abort-current-inline-script document.addEventListener popunder
 lxmanga.top#$#abort-current-inline-script $ PopUnder
 www.toptruyenzone15.com#$#abort-current-inline-script Promise instance
@@ -4983,13 +5022,13 @@ cunghocvui.com#$#abort-current-inline-script document.addEventListener opened_wi
 yanhh3d.you,x.chinav.sex#$#abort-current-inline-script document.addEventListener opup
 www.toptruyenzone15.com#$#abort-current-inline-script setTimeout open
 www.pumpcrate.com#$#abort-current-inline-script addEvent popu
-www.sieutamphim.tech,freeplayervideo.com,player-cdn.com,playhydrax.com,hopphim.online,streamc.xyz,qmhv3.space,qmh.garden#$#override-property-read open noopFunc
+www.sieutamphim.tech,freeplayervideo.com,player-cdn.com,playhydrax.com,hopphim.online,streamc.xyz,qmhv3.cfd,qmh.garden#$#override-property-read open noopFunc
 abysscdn.com,freeplayervideo.com,player-cdn.com,playhydrax.com#$#abort-current-inline-script document.getElementById openPop
 nettruyenar.com#$#abort-on-property-read links
 hhvsub1.com#$#abort-current-inline-script WebAssembly globalThis
 hh3dhay.*#$#abort-current-inline-script Symbol /break|case/
 gocmod.com#$#abort-current-inline-script jQuery popup
-sexmupxinh.cc#$#abort-on-property-read Cookies
+sexmupxinh.net#$#abort-on-property-read Cookies
 ios.codevn.net#$#abort-current-inline-script jQuery Popup
 laophatgia.fit#$#abort-current-inline-script document.getElementsByClassName reading-content
 www.sieutamphim.tech#$#abort-on-property-write _$_d52e
@@ -4998,18 +5037,18 @@ checkscam.vn#$#abort-current-inline-script document.addEventListener open
 haysexvn.shop#$#abort-current-inline-script document.addEventListener adx
 clipphot.co#$#abort-current-inline-script document.addEventListener POP
 audiotruyenfull.com#$#abort-current-inline-script document.addEventListener ai_run
-audiotruyenfull.com,trumtruyen.xyz,www.baprang4.com#$#abort-current-inline-script setTimeout Aff
+audiotruyenfull.com,trumtruyen.xyz,www.baprang5.com#$#abort-current-inline-script setTimeout Aff
 subnhanh.plus#$#abort-current-inline-script $ pop
 quykhu.com#$#abort-current-inline-script document.addEventListener atob
 www.asu.baby#$#abort-on-property-read initialAdURLs
 cap3.video#$#prevent-listener click /setTimeout|e\\.target/; prevent-listener click d .art-control-fullscreen; prevent-listener fullscreenchange e.target;
 animehay18.site#$#prevent-listener click popup
-rophimz.org.uk,motphimz.to,phimmoic.vc#$#prevent-listener click ads
+rophimz.org.vc,motphimz.to,phimmoic.vc#$#prevent-listener click ads
 laodong.vn#$#abort-current-inline-script window.addEventListener AdBlock
 18tube.uk#$#abort-current-inline-script document.addEventListener ads
 motchillw.ac,fcloud.live#$#prevent-listener click links
 motchillw.ac#$#prevent-listener click sessionStorage
-qmhv3.space,qmh.garden#$#abort-on-property-read sessionStorage
+qmhv3.cfd,qmh.garden#$#abort-on-property-read sessionStorage
 beatvn.online#$#abort-current-inline-script document.addEventListener Redirect
 onflix.lat#$#prevent-listener click fast_link
 tophim.rest#$#prevent-listener click pop
@@ -5747,6 +5786,7 @@ open.spotify.com#$#use-blob
 ||alluviopurreic.com^
 ||allworkovergot.com^
 ||alvanhaybox.com^
+||amber-cdn.lol^
 ||ambotalaing.com^
 ||amenpitau.com^
 ||amselragman.com^
@@ -5766,6 +5806,7 @@ open.spotify.com#$#use-blob
 ||araceresole.com^
 ||archeusdungs.com^
 ||architectureagreeablecrouch.com^
+||arctoidvolumed.com^
 ||areekwiney.com^
 ||aretteauxil.qpon^
 ||arhatsfenman.com^
@@ -5988,9 +6029,9 @@ open.spotify.com#$#use-blob
 ||cv4.workers.dev^
 ||cyberspace92.net^
 ||dabblespaver.com^
-||daffytrainel.com^
 ||dagobasaspasia.com^
 ||dalkawe.com^
+||dangaholiday.com^
 ||darklewawa.com^
 ||dcfmwnqbig.icu^
 ||decafeligiblyhad.com^
@@ -6018,6 +6059,7 @@ open.spotify.com#$#use-blob
 ||dimetryubiquit.com^
 ||dinespendn.com^
 ||dingerepilobe.com^
+||dingeydottier.click^
 ||dinkiersenhora.com^
 ||dinusoronoko.com^
 ||dirgesimious.com^
@@ -6045,7 +6087,6 @@ open.spotify.com#$#use-blob
 ||dualistesseda.com^
 ||ducatflapper.com^
 ||ductilevoider.com^
-||dulcelykankie.com^
 ||dunanscastle.org^
 ||duskishwinrace.com^
 ||dynamitefinishingmimic.com^
@@ -6232,7 +6273,6 @@ open.spotify.com#$#use-blob
 ||hambonejataco.com^
 ||harbor-quiet-cdn-98.workers.dev^
 ||hardyforges.com^
-||harnpannymphal.com^
 ||hattedfunaria.com^
 ||haviourfostell.com^
 ||haydntaal.com^
@@ -6394,6 +6434,7 @@ open.spotify.com#$#use-blob
 ||lettenfluoric.com^
 ||leucosmutty.com^
 ||leudsarriba.com^
+||lichtsplaters.com^
 ||lieusjabbed.com^
 ||liftjoinant.com^
 ||ligninkeftiu.com^
@@ -6436,6 +6477,7 @@ open.spotify.com#$#use-blob
 ||mapssufeism.com^
 ||maraywreath.com^
 ||marble-delta-cdn-51.workers.dev^
+||marble-quartz-cdn-72.workers.dev^
 ||marginoboles.com^
 ||martingfingian.com^
 ||martylatah.com^
@@ -6493,7 +6535,6 @@ open.spotify.com#$#use-blob
 ||nevalyashka.link^
 ||newlyhalloed.com^
 ||newsboydurance.cfd^
-||newsmanbrunel.com^
 ||newtsbowk.com^
 ||nhanweigh.com^
 ||nincomunamply.com^
@@ -6611,7 +6652,6 @@ open.spotify.com#$#use-blob
 ||prizefamily.com^
 ||proceduresto3.net^
 ||prognosiscoloredpractical.com^
-||project1service.com^
 ||publicretia.com^
 ||pucaanova.com^
 ||puceronplouky.com^
@@ -6684,6 +6724,7 @@ open.spotify.com#$#use-blob
 ||roledipocras.com^
 ||roommatepetition.com^
 ||rosasyndic.com^
+||rtisuitly.com^
 ||ruamupr.com^
 ||ruddytoph.com^
 ||ruderalweiring.com^
@@ -6977,7 +7018,6 @@ open.spotify.com#$#use-blob
 ||waivinggilim.com^
 ||walkingdrunkard.com^
 ||wangunssealery.com^
-||warkedmalie.com^
 ||warlessstarved.com^
 ||warmsquare.top^
 ||warthcoes.com^
@@ -7041,6 +7081,7 @@ open.spotify.com#$#use-blob
 ||zygousgauby.com^
 ||zzlocalsquared.com^
 ! *** abp-filters-anti-cv:3rd-party/cloudfront.txt ***
+||d1x8z4j3m8tru4.cloudfront.net^
 ||d33f51dyacx7bd.cloudfront.net^
 ||d7oc8z3lu6svo.cloudfront.net^
 ||dvwztnx4ab3fl.cloudfront.net^
