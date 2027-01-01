@@ -1,10 +1,10 @@
 [Adblock Plus 2.0]
-! Checksum: 348lqu/ByqmFoFQBv/B98A
+! Checksum: MU9dePYGeDBv64bJkXy0Ug
 ! id: 294D21F0-B3DC-11EF-9B01-F73C7F3A4DB5
-! DiffUrl: https://easylist-downloads.adblockplus.org/v3/diff/distraction-control-free/19ff2e84b3dedddc9c28a37d394381192797daaf.json
-! Version: 202612280702
+! DiffUrl: https://easylist-downloads.adblockplus.org/v3/diff/distraction-control-free/edd81226b3cbdc495b3c8f7aab9390224bd9103f.json
+! Version: 202701010702
 ! Title: Free - Distraction Control
-! Last modified: 28 Dec 2026 07:02 UTC
+! Last modified: 01 Jan 2027 07:02 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://help.getadblock.com/support/home
 !
@@ -229,6 +229,7 @@ gbnews.com#$#simulate-mouse-event '.tp-modal-open .tp-close'
 wowcher.*#$#simulate-mouse-event '.modal-open button[aria-label="Close Modal"]'
 wowcher.*#$#simulate-mouse-event '.exit-promo-modal[style^="display: block;"] button[aria-label="Close modal"]'
 arizonainn.com#$#simulate-mouse-event '.modal-popup.uk-open .uk-modal-close-outside'
+korkmazstore.com.tr#$#simulate-mouse-event '#notification-popup:has(.korkmaz-kampanya-box) .t-modal-close'
 ! *** distraction-control:video/blocking_general.txt ***
 !
 ! general blocking rules
